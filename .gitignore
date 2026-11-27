@@ -1,0 +1,26 @@
+# Visual Studio / C++ build & IDE artifacts
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.sln.docstates
+*.pdb
+*.obj
+*.ilk
+*.exe
+*.tlog
+*.log
+*.idb
+ipch/
+
+# Staging / notes / archives
+ChristanJamieson_Pathfinding_Assignment/
+CodeReviewHelp.txt
+CodeReviewQuick.txt
+meme
+rubric.txt
+brief.txt
+*.zip

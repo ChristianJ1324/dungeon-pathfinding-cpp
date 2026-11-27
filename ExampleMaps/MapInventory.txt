@@ -1,0 +1,9 @@
+ValidMap1.txt - valid map, A* can find a path, graph traversal shows a disconnected graph case
+ValidMap2.txt - valid map, A* can find a path, DFS and BFS can reach all item nodes
+ValidMapNoPath1.txt - valid map but no A* path can be found between start and exit squares
+ValidMapNoPath2.txt - valid map but no A* path can be found between start and exit squares
+InvalidMap1.txt - invalid because it has no start square
+InvalidMap2.txt - invalid because it has no exit square
+InvalidMap3.txt - invalid because it has two start squares
+InvalidMap4.txt - invalid because it has two exit squares
+InvalidMap5.txt - invalid because it does not have exactly ten items
